@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:29:46.012Z",
+  "updatedAt": "2026-12-03T17:46:11.408Z",
   "leagueId": "98767991302996019",
   "leagueSlug": "lec",
   "events": [
@@ -25276,6 +25276,1846 @@
         "strategy": {
           "type": "bestOf",
           "count": 5
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-15T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217492",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-15T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217580",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-16T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217460",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Natus Vincere",
+            "code": "NAVI",
+            "image": "http://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-16T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217452",
+        "flags": [],
+        "teams": [
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-17T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217540",
+        "flags": [],
+        "teams": [
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-17T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217588",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-18T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217428",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-18T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217576",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-21T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217520",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-21T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217464",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Natus Vincere",
+            "code": "NAVI",
+            "image": "http://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-22T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217504",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-22T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217568",
+        "flags": [],
+        "teams": [
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217556",
+        "flags": [],
+        "teams": [
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217440",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T13:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217468",
+        "flags": [],
+        "teams": [
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Natus Vincere",
+            "code": "NAVI",
+            "image": "http://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T15:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217528",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T17:30:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217500",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-25T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217536",
+        "flags": [],
+        "teams": [
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-25T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217448",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-28T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217512",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-28T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217444",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-29T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217488",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-29T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217544",
+        "flags": [],
+        "teams": [
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217564",
+        "flags": [],
+        "teams": [
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217480",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Natus Vincere",
+            "code": "NAVI",
+            "image": "http://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T13:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217516",
+        "flags": [],
+        "teams": [
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T15:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217472",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Natus Vincere",
+            "code": "NAVI",
+            "image": "http://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T17:30:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217592",
+        "flags": [],
+        "teams": [
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-01T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217436",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-01T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217552",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-04T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217560",
+        "flags": [],
+        "teams": [
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-04T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217476",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Natus Vincere",
+            "code": "NAVI",
+            "image": "http://static.lolesports.com/teams/1752746833620_NAVI_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-05T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217424",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-05T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217572",
+        "flags": [],
+        "teams": [
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-06T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217524",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-06T18:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217432",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Team Heretics",
+            "code": "TH",
+            "image": "http://static.lolesports.com/teams/1672933861879_Heretics-Full-Color.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T13:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217496",
+        "flags": [],
+        "teams": [
+          {
+            "name": "SK Gaming",
+            "code": "SK",
+            "image": "http://static.lolesports.com/teams/1643979272144_SK_Monochrome.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Team Vitality",
+            "code": "VIT",
+            "image": "http://static.lolesports.com/teams/1675865863968_Vitality_FullColor.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T15:15:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217548",
+        "flags": [],
+        "teams": [
+          {
+            "name": "GIANTX",
+            "code": "GX",
+            "image": "http://static.lolesports.com/teams/1765897105091_GIANTX-logotype-white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fnatic",
+            "code": "FNC",
+            "image": "http://static.lolesports.com/teams/1631819669150_fnc-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T17:30:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217584",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Movistar KOI",
+            "code": "MKOI",
+            "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "G2 Esports",
+            "code": "G2",
+            "image": "http://static.lolesports.com/teams/G2-FullonDark.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-08T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 4",
+      "league": {
+        "name": "LEC",
+        "slug": "lec"
+      },
+      "match": {
+        "id": "117682466380217532",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Karmine Corp",
+            "code": "KC",
+            "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Shifters",
+            "code": "SHFT",
+            "image": "http://static.lolesports.com/teams/1765897071435_600px-Shifters_allmode.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
         }
       }
     }
