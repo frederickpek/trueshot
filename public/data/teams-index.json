@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:57:48.019Z",
+  "updatedAt": "2026-12-07T21:20:33.570Z",
   "leagues": [
     {
       "id": "98767991299243165",
@@ -100,6 +100,18 @@
       "gprScore": 1239
     },
     {
+      "slug": "vivo-keyd",
+      "name": "Keyd Stars",
+      "code": "KEYD",
+      "leagueSlug": "cblol-brazil",
+      "leagueName": "CBLOL",
+      "leagueId": "98767991332355509",
+      "region": "BRAZIL",
+      "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+      "gprRank": 44,
+      "gprScore": 1171
+    },
+    {
       "slug": "leviatan-esports",
       "name": "LEVIATÁN",
       "code": "LEV",
@@ -158,18 +170,6 @@
       "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
       "gprRank": 38,
       "gprScore": 1193
-    },
-    {
-      "slug": "vivo-keyd",
-      "name": "Vivo Keyd Stars",
-      "code": "VKS",
-      "leagueSlug": "cblol-brazil",
-      "leagueName": "CBLOL",
-      "leagueId": "98767991332355509",
-      "region": "BRAZIL",
-      "image": "http://static.lolesports.com/teams/1670542079678_vks.png",
-      "gprRank": 44,
-      "gprScore": 1171
     },
     {
       "slug": "fearx",
