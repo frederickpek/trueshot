@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:50:10.206Z",
+  "updatedAt": "2026-12-17T20:15:45.937Z",
   "leagueId": "98767991332355509",
   "leagueSlug": "cblol-brazil",
   "events": [
@@ -16237,6 +16237,1396 @@
       },
       "match": {
         "id": "117275453885353242",
+        "flags": [],
+        "teams": [
+          {
+            "name": "TBD",
+            "code": "TBD",
+            "image": "https://static.lolesports.com/teams/team-tbd.png",
+            "result": null,
+            "record": null
+          },
+          {
+            "name": "TBD",
+            "code": "TBD",
+            "image": "https://static.lolesports.com/teams/team-tbd.png",
+            "result": null,
+            "record": null
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 5
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951532",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T17:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951566",
+        "flags": [],
+        "teams": [
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T18:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951528",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951554",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-23T20:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951568",
+        "flags": [],
+        "teams": [
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951534",
+        "flags": [],
+        "teams": [
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T17:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951524",
+        "flags": [],
+        "teams": [
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T18:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951556",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951550",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-24T20:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 1",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951530",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951564",
+        "flags": [],
+        "teams": [
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T17:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951538",
+        "flags": [],
+        "teams": [
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T18:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951560",
+        "flags": [],
+        "teams": [
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951548",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-30T20:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951518",
+        "flags": [],
+        "teams": [
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951570",
+        "flags": [],
+        "teams": [
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T17:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951540",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T18:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951552",
+        "flags": [],
+        "teams": [
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951522",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-01-31T20:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 2",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951546",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-06T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951558",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-06T17:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951520",
+        "flags": [],
+        "teams": [
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-06T18:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951562",
+        "flags": [],
+        "teams": [
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-06T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951542",
+        "flags": [],
+        "teams": [
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951526",
+        "flags": [],
+        "teams": [
+          {
+            "name": "RED Kalunga",
+            "code": "RED",
+            "image": "http://static.lolesports.com/teams/1631820575924_red-2021-worlds.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Fluxo W7M",
+            "code": "FX",
+            "image": "http://static.lolesports.com/teams/1766161431111_LogoColorida.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T17:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951544",
+        "flags": [],
+        "teams": [
+          {
+            "name": "LOUD",
+            "code": "LOUD",
+            "image": "http://static.lolesports.com/teams/Logo-LOUD-Esports_Original.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "LOS",
+            "code": "LOS",
+            "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T18:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951536",
+        "flags": [],
+        "teams": [
+          {
+            "name": "paiN Gaming",
+            "code": "PAIN",
+            "image": "http://static.lolesports.com/teams/1674657011011_pain_logo_white.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "FURIA",
+            "code": "FUR",
+            "image": "http://static.lolesports.com/teams/FURIA---black.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-07T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Week 3",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117710319785951572",
+        "flags": [],
+        "teams": [
+          {
+            "name": "KaBuM! Eports",
+            "code": "KBM",
+            "image": "http://static.lolesports.com/teams/1774199720854_kbm_c_w.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          },
+          {
+            "name": "Keyd Stars",
+            "code": "KEYD",
+            "image": "http://static.lolesports.com/teams/1796663881885_elmo-keyd1.png",
+            "result": {
+              "outcome": null,
+              "gameWins": 0
+            },
+            "record": {
+              "wins": 0,
+              "losses": 0
+            }
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 1
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-13T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Play-Ins",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117801901816856842",
+        "flags": [],
+        "teams": [
+          {
+            "name": "TBD",
+            "code": "TBD",
+            "image": "https://static.lolesports.com/teams/team-tbd.png",
+            "result": null,
+            "record": null
+          },
+          {
+            "name": "TBD",
+            "code": "TBD",
+            "image": "https://static.lolesports.com/teams/team-tbd.png",
+            "result": null,
+            "record": null
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-13T19:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Play-Ins",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117801901816856846",
+        "flags": [],
+        "teams": [
+          {
+            "name": "TBD",
+            "code": "TBD",
+            "image": "https://static.lolesports.com/teams/team-tbd.png",
+            "result": null,
+            "record": null
+          },
+          {
+            "name": "TBD",
+            "code": "TBD",
+            "image": "https://static.lolesports.com/teams/team-tbd.png",
+            "result": null,
+            "record": null
+          }
+        ],
+        "strategy": {
+          "type": "bestOf",
+          "count": 3
+        }
+      }
+    },
+    {
+      "startTime": "2027-02-14T16:00:00Z",
+      "state": "unstarted",
+      "type": "match",
+      "blockName": "Play-Ins",
+      "league": {
+        "name": "CBLOL",
+        "slug": "cblol-brazil"
+      },
+      "match": {
+        "id": "117801901816856850",
         "flags": [],
         "teams": [
           {
